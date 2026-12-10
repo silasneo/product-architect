@@ -59,7 +59,7 @@ product-architect/
 ├── README.md                     This overview
 ├── SKILL.md                      The AI skill — load this into your assistant
 ├── CHANGELOG.md                  Version history
-├── LICENSE.md                    Licence status and usage notice
+├── LICENSE                       MIT License
 ├── guides/
 │   ├── Quick-Start-Guide.md              Setup, the six modes and example prompts
 │   ├── Product-Discovery-Guide.md        Interviews, evidence and demand testing
@@ -227,7 +227,7 @@ Product Architect improves through real founder use. Helpful contributions inclu
 - **Suggestions** — propose improvements to templates, guides or examples, explaining the founder problem the change solves.
 - **Pull requests** — keep changes focused, preserve the folder structure, check internal links, and never include real customer data, secrets or confidential information.
 
-Please note that the licence for this content has not yet been selected (see [LICENSE.md](LICENSE.md)). Contributions may be accepted once the maintainer publishes licence and contribution terms.
+Unless you state otherwise, contributions you submit are accepted under the same MIT License as the rest of Product Architect (see [LICENSE](LICENSE)).
 
 ## Disclaimers
 
@@ -237,7 +237,20 @@ Please note that the licence for this content has not yet been selected (see [LI
 - **Evidence is your responsibility.** The skill is designed not to invent evidence, but you remain responsible for verifying facts, research and claims.
 - **Protect sensitive information.** Do not paste passwords, API keys, private keys, bank details or unnecessary personal data into AI tools.
 - **Illustrative examples.** The ShelfCredit examples are fictional. Any resemblance to real businesses or people is unintended.
-- **Licence pending.** Public availability of these files does not by itself grant permission to reuse, modify or redistribute them. See [LICENSE.md](LICENSE.md).
+- **Licence scope.** The MIT License covers the Product Architect materials only. See the Licence section below.
+
+## Licence
+
+Product Architect is released under the **MIT License**. Copyright (c) 2026 Silas Okwoche, creator of the AI Founder Toolkit brand. See [LICENSE](LICENSE) for the full text.
+
+You may use, copy, modify, merge, publish, distribute, sublicense and sell copies of Product Architect, provided the copyright notice and permission notice in `LICENSE` are included in all copies or substantial portions. This applies to the downloadable ZIP package too, which includes the `LICENSE` file.
+
+**What the MIT License does not cover:**
+
+- the **AI Founder Toolkit** name and brand, or any trademarks or logos associated with it;
+- the separately distributed paid products, **Fundraising Copilot** and **AI Builder Copilot**, which are not part of this repository and are not licensed under MIT.
+
+Your own outputs — the idea briefs, discovery notes, PRDs and handoffs you create with this kit — are yours.
 
 ---
 

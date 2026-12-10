@@ -51,11 +51,14 @@ The format is based on the common "Keep a Changelog" convention, and the project
 ### Added — Project files
 
 - README with setup, usage, copy-and-use prompts, ecosystem overview, contribution guidance and disclaimers.
-- LICENSE.md stating that a licence has not yet been selected.
+- `LICENSE` — MIT License, Copyright (c) 2026 Silas Okwoche.
+
+### Changed — licensing decision
+
+- Product Architect is released under the MIT License. The earlier `LICENSE.md` placeholder ("licence not yet selected") has been replaced by the `LICENSE` file. The README now has a Licence section explaining that the MIT License does not cover the AI Founder Toolkit brand, trademarks or logos, or the separately distributed paid products (Fundraising Copilot and AI Builder Copilot).
 
 ### Known limitations
 
-- Licence not yet selected — see `LICENSE.md`.
 - Behaviour varies between AI assistants and model versions; run the Quality Test Cases with your assistant.
 - Competitor research quality depends on whether the assistant has web access.
 - Guidance is general and not tailored to any specific jurisdiction's laws or regulations.
