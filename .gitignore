@@ -1,0 +1,31 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor and IDE folders
+.vscode/
+.idea/
+*.swp
+*~
+
+# Environment files and secrets - never commit these
+.env
+.env.*
+*.pem
+*.key
+secrets/
+
+# Build output, packaged downloads and caches
+# (ZIP packages are built from this repository and distributed separately)
+*.zip
+dist/
+build/
+__pycache__/
+node_modules/
+.cache/
+
+# Local scratch files
+scratch/
+*.tmp
+*.log
